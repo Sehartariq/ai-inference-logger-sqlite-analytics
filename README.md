@@ -2,7 +2,6 @@
 
 A local data-logging and analytics pipeline for AI predictions, built with Python's standard-library `sqlite3`, **Pandas**, and **Matplotlib**. Predictions are persisted in a SQLite database, queried with SQL, loaded into a Pandas DataFrame for statistics, exported to CSV, and visualized in six historical charts.
 
-Week 08 lab project (AI Analytics). All seven student tasks completed.
 
 ---
 
