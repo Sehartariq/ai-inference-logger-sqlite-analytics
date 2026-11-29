@@ -29,8 +29,8 @@ for i in range(30):
     cur.execute("""
         INSERT INTO predictions
         (timestamp, model_name, input_name, predicted_class,
-         confidence, inference_ms, device_type)
-        VALUES (?, ?, ?, ?, ?, ?, ?)
+         confidence, inference_ms, device_type, is_simulated)
+        VALUES (?, ?, ?, ?, ?, ?, ?, 1)
         """, (
             event_time.isoformat(timespec="seconds"),
             model_name,
